@@ -1,0 +1,261 @@
+@import './styles/tokens.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+    min-width: 0;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+}
+
+img {
+  -webkit-user-drag: none !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -webkit-touch-callout: none !important;
+  pointer-events: none !important;
+}
+
+[draggable="false"] {
+  -webkit-user-drag: none !important;
+}
+
+.transition-surface {
+  transition-property: background-color, border-color, color, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transition-transform-opacity {
+  transition-property: transform, opacity;
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: var(--radius);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+
+.rich-tooltip {
+  position: fixed;
+  z-index: 100000;
+  pointer-events: none;
+  background: hsl(var(--popover));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+  padding: 5px 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: hsl(var(--popover-foreground));
+  line-height: 1.25;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity 0.12s ease, transform 0.12s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+}
+
+.rich-tooltip.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.rich-tooltip .tooltip-kbd {
+  background: hsl(var(--muted));
+  border: 1px solid hsl(var(--border));
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  color: hsl(var(--muted-foreground));
+  line-height: 1.35;
+  letter-spacing: 0.3px;
+}
+
+.rich-tooltip .tooltip-kbd.hidden {
+  display: none !important;
+}
+
+.rich-tooltip.hidden {
+  display: none !important;
+}
+
+.hero-title-gradient {
+  padding-top: 0.04em;
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--foreground)) 22%,
+    hsl(var(--foreground) / 0.62) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@media (forced-colors: active) {
+  .hero-title-gradient {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+:root {
+  --horizon-glow-color: #ffffff;
+  --horizon-rim-color: #ffffff;
+  --horizon-bloom-a0: 0.16;
+  --horizon-bloom-a1: 0.11;
+  --horizon-bloom-a2: 0.06;
+  --horizon-bloom-a3: 0.024;
+  --horizon-bloom-a4: 0.006;
+  --horizon-rim-peak: 0.88;
+  --horizon-rim-mid: 0.58;
+  --horizon-rim-edge: 0.16;
+  --horizon-halo-peak: 0.22;
+  --horizon-halo-edge: 0.05;
+}
+
+@keyframes horizon-star-twinkle {
+  0%,
+  100% {
+    opacity: 0.14;
+  }
+  50% {
+    opacity: 0.42;
+  }
+}
+
+.horizon-star {
+  position: absolute;
+  border-radius: 9999px;
+  background-color: hsl(var(--foreground) / 0.65);
+  animation: horizon-star-twinkle 4.5s ease-in-out infinite;
+}
+
+@keyframes horizon-meteor-fall {
+  0% {
+    transform: translate3d(-100px, 0, 0) scaleX(0.55);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--meteor-peak, 0.35);
+  }
+  42% {
+    opacity: var(--meteor-mid, 0.24);
+  }
+  65%,
+  100% {
+    transform: translate3d(340px, 0, 0) scaleX(1);
+    opacity: 0;
+  }
+}
+
+.horizon-meteor {
+  display: block;
+  position: relative;
+  height: 1px;
+  --meteor-peak: 0.8;
+  --meteor-mid: 0.45;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    hsl(var(--foreground) / 0.22) 50%,
+    hsl(0 0% 100% / 0.9) 100%
+  );
+  opacity: 0;
+  animation-name: horizon-meteor-fall;
+  animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1);
+  animation-iteration-count: infinite;
+}
+
+.horizon-meteor::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 2.5px;
+  height: 2.5px;
+  border-radius: 9999px;
+  transform: translateY(-50%);
+  background-color: hsl(0 0% 100%);
+}
+
+.horizon-paused .horizon-star,
+.horizon-paused .horizon-meteor {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .horizon-star,
+  .horizon-meteor {
+    animation: none !important;
+  }
+  .horizon-meteor {
+    opacity: 0 !important;
+  }
+}
+
+.bento-card {
+  background: linear-gradient(180deg, hsl(0 0% 12% / 0.94) 0%, hsl(0 0% 9.4% / 0.98) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.bento-card-rim {
+  position: absolute;
+  inset-inline: 12%;
+  top: 0;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.12) 24%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 255, 255, 0.12) 76%,
+    transparent 100%
+  );
+  opacity: 0.7;
+  transition: opacity 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bento-card:hover .bento-card-rim {
+  opacity: 0.95;
+}

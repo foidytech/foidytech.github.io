@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://foidytech.github.io/ru</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://foidytech.github.io/ru/foidyhub</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en/foidyhub</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://foidytech.github.io/ru/openway</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/openway" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/openway" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/openway" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en/openway</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/openway" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/openway" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/openway" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://foidytech.github.io/ru/projects</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/projects" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/projects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/projects" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en/projects</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/projects" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/projects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/projects" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://foidytech.github.io/ru/foidyhub/autoclicker</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub/autoclicker" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub/autoclicker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub/autoclicker" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en/foidyhub/autoclicker</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub/autoclicker" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub/autoclicker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub/autoclicker" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://foidytech.github.io/ru/foidyhub/aligna</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub/aligna" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub/aligna" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub/aligna" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en/foidyhub/aligna</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub/aligna" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub/aligna" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub/aligna" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://foidytech.github.io/ru/foidyhub/search</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub/search" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub/search" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub/search" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foidytech.github.io/en/foidyhub/search</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://foidytech.github.io/ru/foidyhub/search" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foidytech.github.io/en/foidyhub/search" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foidytech.github.io/en/foidyhub/search" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

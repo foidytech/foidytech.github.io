@@ -1,0 +1,21 @@
+{
+  "name": "Foidy Technologies",
+  "short_name": "Foidy",
+  "description": "Разработка быстрых и удобных утилит для Windows и прикладных веб-сервисов",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo.png",
+      "sizes": "256x192",
+      "type": "image/png"
+    }
+  ]
+}
