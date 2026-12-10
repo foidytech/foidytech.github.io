@@ -4,7 +4,6 @@ import {
   Activity,
   ArrowRight,
   Boxes,
-  Check,
   CheckCircle2,
   ExternalLink,
   Github,
@@ -17,7 +16,6 @@ import {
   Zap,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { getApp } from '../data/apps';
 import { getAssetUrl } from '../utils/assets';
 import { SEO, getSiteOrigin } from '../components/SEO';
 import { AppHeroBackground } from '../components/AppHeroBackground';
@@ -28,9 +26,8 @@ const OPENWAY_RELEASE_URL =
 const OPENWAY_REPO_URL = 'https://github.com/foidy/OpenWay';
 
 export const OpenWayPage: React.FC = () => {
-  const { lang, localizePath, t } = useLanguage();
+  const { localizePath, t } = useLanguage();
   const siteOrigin = getSiteOrigin();
-  const changelog = useMemo(() => getApp('openway', lang)?.changelog ?? [], [lang]);
 
   const features = useMemo(
     () => [
@@ -70,7 +67,6 @@ export const OpenWayPage: React.FC = () => {
 
   const specs = useMemo(
     () => [
-      { label: t('openway.spec_version_label'), value: 'v1.0.0' },
       { label: t('openway.spec_platform_label'), value: 'Windows 10 / 11 (x64)' },
       { label: t('openway.spec_driver_label'), value: 'WinDivert 2.2.2' },
       { label: t('openway.spec_admin_label'), value: t('openway.spec_admin_val') },
@@ -93,7 +89,6 @@ export const OpenWayPage: React.FC = () => {
           name: 'Foidy OpenWay',
           operatingSystem: 'Windows 10, Windows 11 (x64)',
           applicationCategory: 'UtilitiesApplication',
-          softwareVersion: '1.0.0',
           description: t('openway.seo_desc'),
           offers: {
             '@type': 'Offer',
@@ -144,14 +139,9 @@ export const OpenWayPage: React.FC = () => {
                 />
               </div>
               <div className="text-left">
-                <div className="flex items-center gap-2">
-                  <span className="text-sm font-semibold tracking-tight text-foreground">
-                    Foidy OpenWay
-                  </span>
-                  <span className="text-[11px] px-1.5 py-0.5 rounded bg-muted/90 text-muted-foreground font-mono">
-                    v1.0.0
-                  </span>
-                </div>
+                <span className="block text-sm font-semibold tracking-tight text-foreground">
+                  Foidy OpenWay
+                </span>
                 <span className="text-xs text-muted-foreground">
                   {t('openway.hero_subbadge')}
                 </span>
@@ -354,61 +344,6 @@ export const OpenWayPage: React.FC = () => {
           </div>
         </div>
       </section>
-
-      {changelog.length > 0 && (
-        <section id="changelog" className="py-16 sm:py-20 border-b border-border scroll-mt-20">
-          <div className="max-w-[72rem] mx-auto px-6">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 max-w-3xl mb-8">
-              <div>
-                <h2 className="text-xl sm:text-2xl font-semibold tracking-tight text-foreground mb-1.5">
-                  {t('openway.changelog_title')}
-                </h2>
-                <p className="text-xs text-muted-foreground">
-                  {t('openway.changelog_desc')}
-                </p>
-              </div>
-              <a
-                href={`${OPENWAY_REPO_URL}/releases`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-surface"
-              >
-                <span>{t('openway.releases_github')}</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-            </div>
-
-            <div className="space-y-6 max-w-3xl">
-              {changelog.map((log) => (
-                <div
-                  key={log.version}
-                  id={log.version}
-                  className="group p-6 rounded-lg border border-border bg-card/20 space-y-3 scroll-mt-24 transition-surface hover:border-foreground/30 relative"
-                >
-                  <div className="flex items-center gap-3">
-                    <span className="font-mono text-sm font-semibold text-foreground">
-                      {log.version}
-                    </span>
-                    {log.current && (
-                      <span className="text-[11px] px-2 py-0.5 rounded border border-border bg-secondary text-secondary-foreground font-mono">
-                        {t('hub.current_badge')}
-                      </span>
-                    )}
-                  </div>
-                  <ul className="space-y-2 text-xs text-muted-foreground">
-                    {log.changes.map((change, i) => (
-                      <li key={i} className="flex items-start gap-2">
-                        <Check className="w-3.5 h-3.5 text-foreground/70 shrink-0 mt-0.5" />
-                        <span>{change}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
 
       <section className="pt-14 pb-8 sm:pb-10">
         <div className="max-w-[72rem] mx-auto px-6 space-y-8">

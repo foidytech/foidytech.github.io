@@ -1,7 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getApp } from '../data/apps';
-import { ArrowLeft, Check } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { NotFoundPage } from './NotFoundPage';
 import { getAssetUrl } from '../utils/assets';
 import { useLanguage } from '../context/LanguageContext';
@@ -34,7 +34,6 @@ export const AppDetailPage: React.FC = () => {
           name: app.name,
           operatingSystem: app.specs.platform,
           applicationCategory: 'UtilitiesApplication',
-          softwareVersion: app.version,
           description: app.description,
           offers: {
             '@type': 'Offer',
@@ -95,9 +94,6 @@ export const AppDetailPage: React.FC = () => {
                   <h1 className="text-2xl/[1.3] sm:text-3xl/[1.3] font-semibold tracking-tight text-foreground">
                     {app.name}
                   </h1>
-                  <span className="text-xs px-2 py-0.5 rounded bg-muted/90 text-muted-foreground font-mono">
-                    v{app.version}
-                  </span>
                   <span className="text-xs px-2 py-0.5 rounded border border-border bg-secondary/90 text-secondary-foreground">
                     {app.category}
                   </span>
@@ -190,50 +186,6 @@ export const AppDetailPage: React.FC = () => {
           </div>
         </div>
       </section>
-
-      {app.changelog && app.changelog.length > 0 && (
-        <section id="changelog" className="py-16 border-b border-border scroll-mt-20">
-          <div className="max-w-[72rem] mx-auto px-6">
-            <div className="max-w-xl mb-8">
-              <h2 className="text-xl sm:text-2xl font-semibold tracking-tight text-foreground mb-2">
-                {t('app.changelog_heading')}
-              </h2>
-              <p className="text-xs text-muted-foreground">
-                {t('app.changelog_subheading')}
-              </p>
-            </div>
-
-            <div className="space-y-6 max-w-3xl">
-              {app.changelog.map((log) => (
-                <div
-                  key={log.version}
-                  id={log.version}
-                  className="group p-6 rounded-lg border border-border bg-card/20 space-y-3 scroll-mt-24 transition-surface hover:border-foreground/30 relative"
-                >
-                  <div className="flex items-center gap-3">
-                    <span className="font-mono text-sm font-semibold text-foreground">
-                      {log.version}
-                    </span>
-                    {log.current && (
-                      <span className="text-[11px] px-2 py-0.5 rounded border border-border bg-secondary text-secondary-foreground font-mono">
-                        {t('hub.current_badge')}
-                      </span>
-                    )}
-                  </div>
-                  <ul className="space-y-1.5 text-xs text-muted-foreground">
-                    {log.changes.map((change, i) => (
-                      <li key={i} className="flex items-start gap-2">
-                        <Check className="w-3.5 h-3.5 text-foreground/70 shrink-0 mt-0.5" />
-                        <span>{change}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
 
       <section className="pt-14 pb-6 sm:pb-8">
         <div className="max-w-[72rem] mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6">

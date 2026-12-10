@@ -30,7 +30,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       badge: 'Популярное',
       techStack: ['Windows', 'Локально', 'Без телеметрии'],
       link: '/foidyhub',
-      status: 'Релиз v1.0.0'
+      status: 'Релиз'
     },
     {
       id: 'openway',
@@ -43,7 +43,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       badge: 'Новое',
       techStack: ['Windows', 'Без телеметрии', 'Open Source'],
       link: '/openway',
-      status: 'Релиз v1.0.0'
+      status: 'Релиз'
     },
     {
       id: 'autoclicker',
@@ -55,7 +55,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       icon: 'assets/icons/autoclicker.webp',
       techStack: ['Windows', 'FoidyHub', 'Автоматизация'],
       link: '/foidyhub/autoclicker',
-      status: 'Релиз v1.0.0'
+      status: 'Релиз'
     },
     {
       id: 'aligna',
@@ -67,7 +67,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       icon: 'assets/icons/aligna.webp',
       techStack: ['Windows', 'FoidyHub', 'Дизайн'],
       link: '/foidyhub/aligna',
-      status: 'Релиз v1.0.0'
+      status: 'Релиз'
     },
     {
       id: 'search',
@@ -79,7 +79,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       icon: 'assets/icons/search.webp',
       techStack: ['Windows', 'FoidyHub', 'Поиск'],
       link: '/foidyhub/search',
-      status: 'Релиз v1.0.0'
+      status: 'Релиз'
     },
     {
       id: 'foidylab',
@@ -120,7 +120,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       badge: 'Popular',
       techStack: ['Windows', 'Offline', 'No Telemetry'],
       link: '/foidyhub',
-      status: 'Release v1.0.0'
+      status: 'Release'
     },
     {
       id: 'openway',
@@ -133,7 +133,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       badge: 'New',
       techStack: ['Windows', 'Zero Telemetry', 'Open Source'],
       link: '/openway',
-      status: 'Release v1.0.0'
+      status: 'Release'
     },
     {
       id: 'autoclicker',
@@ -145,7 +145,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       icon: 'assets/icons/autoclicker.webp',
       techStack: ['Windows', 'FoidyHub', 'Automation'],
       link: '/foidyhub/autoclicker',
-      status: 'Release v1.0.0'
+      status: 'Release'
     },
     {
       id: 'aligna',
@@ -157,7 +157,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       icon: 'assets/icons/aligna.webp',
       techStack: ['Windows', 'FoidyHub', 'Design'],
       link: '/foidyhub/aligna',
-      status: 'Release v1.0.0'
+      status: 'Release'
     },
     {
       id: 'search',
@@ -169,7 +169,7 @@ const LOCALIZED_PROJECTS: Record<Language, ProjectItem[]> = {
       icon: 'assets/icons/search.webp',
       techStack: ['Windows', 'FoidyHub', 'Search'],
       link: '/foidyhub/search',
-      status: 'Release v1.0.0'
+      status: 'Release'
     },
     {
       id: 'foidylab',

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { getAppsList, getFoidyHubChangelog } from '../data/apps';
-import { ExternalLink, Zap, Palette, FolderSync, ShieldCheck, CheckCircle2, Terminal, ArrowRight, Check } from 'lucide-react';
+import { getAppsList } from '../data/apps';
+import { Zap, Palette, FolderSync, ShieldCheck, CheckCircle2, Terminal, ArrowRight, Check } from 'lucide-react';
 import { getAssetUrl } from '../utils/assets';
 import { useLanguage } from '../context/LanguageContext';
 import { HubHeroBackground } from '../components/HubHeroBackground';
@@ -11,7 +11,6 @@ import { WindowsDownloadButton } from '../components/WindowsDownloadButton';
 export const HubPage: React.FC = () => {
   const { lang, localizePath, t } = useLanguage();
   const appsList = getAppsList(lang);
-  const changelog = getFoidyHubChangelog(lang);
   const siteOrigin = getSiteOrigin();
 
   const capabilities = [
@@ -38,7 +37,6 @@ export const HubPage: React.FC = () => {
   ];
 
   const specs = [
-    { label: t('hub.spec_version_label'), value: t('hub.spec_version_val') },
     { label: t('hub.spec_platform_label'), value: t('hub.spec_platform_val') },
     { label: t('hub.spec_stack_label'), value: t('hub.spec_stack_val') },
     { label: t('hub.spec_format_label'), value: t('hub.spec_format_val') }
@@ -57,7 +55,6 @@ export const HubPage: React.FC = () => {
           name: 'FoidyHub',
           operatingSystem: 'Windows 10, Windows 11 (x64)',
           applicationCategory: 'UtilitiesApplication',
-          softwareVersion: '1.0.0',
           description: t('hub.seo_desc'),
           offers: {
             '@type': 'Offer',
@@ -102,13 +99,6 @@ export const HubPage: React.FC = () => {
                 desktopLabel={t('hub.download_btn')}
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium bg-primary text-primary-foreground hover:opacity-90 active:opacity-80 rounded-md transition-surface focus-visible:ring-2 focus-visible:ring-ring"
               />
-              <a
-                href="#changelog"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-foreground bg-card/85 backdrop-blur-sm hover:bg-accent active:bg-accent/80 border border-border hover:border-foreground/25 rounded-md transition-surface focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                <span>{t('hub.view_changelog')}</span>
-                <ArrowRight className="w-4 h-4 shrink-0" />
-              </a>
             </div>
 
             <div className="mt-7 flex items-center justify-center gap-x-5 gap-y-2.5 text-xs text-muted-foreground flex-wrap">
@@ -169,14 +159,9 @@ export const HubPage: React.FC = () => {
                         />
                       </div>
                       <div>
-                        <div className="flex items-center gap-2">
-                          <h3 className="font-medium text-foreground text-base tracking-tight">
-                            {app.name}
-                          </h3>
-                          <span className="text-xs px-1.5 py-0.5 rounded bg-muted text-muted-foreground font-mono">
-                            v{app.version}
-                          </span>
-                        </div>
+                        <h3 className="font-medium text-foreground text-base tracking-tight">
+                          {app.name}
+                        </h3>
                         <p className="text-xs text-muted-foreground mt-0.5">
                           {app.category}
                         </p>
@@ -284,59 +269,6 @@ export const HubPage: React.FC = () => {
                 </div>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="changelog" className="py-20 border-b border-border scroll-mt-20">
-        <div className="max-w-[72rem] mx-auto px-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 max-w-3xl mb-8">
-            <div>
-              <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-foreground mb-2">
-                {t('hub.changelog_title')}
-              </h2>
-              <p className="text-xs text-muted-foreground">
-                {t('hub.changelog_desc')}
-              </p>
-            </div>
-            <a
-              href="https://github.com/foidy/FoidyHub/releases"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-surface"
-            >
-              <span>{t('hub.releases_github')}</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-          </div>
-
-          <div className="space-y-6 max-w-3xl">
-            {changelog.map((log) => (
-              <div
-                key={log.version}
-                id={log.version}
-                className="group p-6 rounded-lg border border-border bg-card/20 space-y-3 scroll-mt-24 transition-surface hover:border-foreground/30 relative"
-              >
-                <div className="flex items-center gap-3">
-                  <span className="font-mono text-sm font-semibold text-foreground">
-                    {log.version}
-                  </span>
-                  {log.current && (
-                    <span className="text-[11px] px-2 py-0.5 rounded border border-border bg-secondary text-secondary-foreground font-mono">
-                      {t('hub.current_badge')}
-                    </span>
-                  )}
-                </div>
-                <ul className="space-y-2 text-xs text-muted-foreground">
-                  {log.changes.map((change, i) => (
-                    <li key={i} className="flex items-start gap-2">
-                      <Check className="w-3.5 h-3.5 text-foreground/70 shrink-0 mt-0.5" />
-                      <span>{change}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
           </div>
         </div>
       </section>
